@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">pgvector</title>
+  <rect width="64" height="64" rx="12" fill="#242938"/>
+  <path d="M15 47h34M17 49V15" fill="none" stroke="#7587a1" stroke-width="2" stroke-linecap="round"/>
+  <path d="m22 42 10-10 12-13m-8 0h8v8" fill="none" stroke="#72b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="42" r="3" fill="#72b7ff"/>
+  <circle cx="31" cy="22" r="3" fill="#a9c9ec"/>
+  <circle cx="42" cy="39" r="3" fill="#a9c9ec"/>
+</svg>

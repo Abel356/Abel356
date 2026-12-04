@@ -8,16 +8,40 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python,java,typescript&amp;theme=light">
-    <img width="213" height="64" alt="Python, Java, TypeScript" title="Python, Java, TypeScript" src="https://go-skill-icons.vercel.app/api/icons?i=python,java,typescript&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python&amp;theme=light">
+    <img width="64" height="64" alt="Python" title="Python" src="https://go-skill-icons.vercel.app/api/icons?i=python&amp;theme=dark">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=javascript,c,cpp&amp;theme=light">
-    <img width="213" height="64" alt="JavaScript, C, C++" title="JavaScript, C, C++" src="https://go-skill-icons.vercel.app/api/icons?i=javascript,c,cpp&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=java&amp;theme=light">
+    <img width="64" height="64" alt="Java" title="Java" src="https://go-skill-icons.vercel.app/api/icons?i=java&amp;theme=dark">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=r,bash&amp;theme=light">
-    <img width="139" height="64" alt="R, Bash" title="R, Bash" src="https://go-skill-icons.vercel.app/api/icons?i=r,bash&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=typescript&amp;theme=light">
+    <img width="64" height="64" alt="TypeScript" title="TypeScript" src="https://go-skill-icons.vercel.app/api/icons?i=typescript&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=javascript&amp;theme=light">
+    <img width="64" height="64" alt="JavaScript" title="JavaScript" src="https://go-skill-icons.vercel.app/api/icons?i=javascript&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=c&amp;theme=light">
+    <img width="64" height="64" alt="C" title="C" src="https://go-skill-icons.vercel.app/api/icons?i=c&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=cpp&amp;theme=light">
+    <img width="64" height="64" alt="C++" title="C++" src="https://go-skill-icons.vercel.app/api/icons?i=cpp&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=r&amp;theme=light">
+    <img width="64" height="64" alt="R" title="R" src="https://go-skill-icons.vercel.app/api/icons?i=r&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=bash&amp;theme=light">
+    <img width="64" height="64" alt="Bash" title="Bash" src="https://go-skill-icons.vercel.app/api/icons?i=bash&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=powershell&amp;theme=light">
+    <img width="64" height="64" alt="PowerShell" title="PowerShell" src="https://go-skill-icons.vercel.app/api/icons?i=powershell&amp;theme=dark">
   </picture>
   <img width="64" height="64" alt="SQL" title="SQL" src="assets/tech-stack/sql.svg">
 </p>
@@ -26,16 +50,36 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=git,githubactions,docker&amp;theme=light">
-    <img width="213" height="64" alt="Git, GitHub Actions, Docker" title="Git, GitHub Actions, Docker" src="https://go-skill-icons.vercel.app/api/icons?i=git,githubactions,docker&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=git&amp;theme=light">
+    <img width="64" height="64" alt="Git" title="Git" src="https://go-skill-icons.vercel.app/api/icons?i=git&amp;theme=dark">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=kubernetes,terraform,gcp&amp;theme=light">
-    <img width="213" height="64" alt="Kubernetes, Terraform, Google Cloud" title="Kubernetes, Terraform, Google Cloud" src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes,terraform,gcp&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=githubactions&amp;theme=light">
+    <img width="64" height="64" alt="GitHub Actions" title="GitHub Actions" src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&amp;theme=dark">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=aws,azure&amp;theme=light">
-    <img width="139" height="64" alt="AWS, Azure" title="AWS, Azure" src="https://go-skill-icons.vercel.app/api/icons?i=aws,azure&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=docker&amp;theme=light">
+    <img width="64" height="64" alt="Docker" title="Docker" src="https://go-skill-icons.vercel.app/api/icons?i=docker&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=kubernetes&amp;theme=light">
+    <img width="64" height="64" alt="Kubernetes" title="Kubernetes" src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=terraform&amp;theme=light">
+    <img width="64" height="64" alt="Terraform" title="Terraform" src="https://go-skill-icons.vercel.app/api/icons?i=terraform&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=gcp&amp;theme=light">
+    <img width="64" height="64" alt="Google Cloud" title="Google Cloud" src="https://go-skill-icons.vercel.app/api/icons?i=gcp&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=aws&amp;theme=light">
+    <img width="64" height="64" alt="AWS" title="AWS" src="https://go-skill-icons.vercel.app/api/icons?i=aws&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=azure&amp;theme=light">
+    <img width="64" height="64" alt="Azure" title="Azure" src="https://go-skill-icons.vercel.app/api/icons?i=azure&amp;theme=dark">
   </picture>
 </p>
 
@@ -43,16 +87,41 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=nodejs,react,nextjs&amp;theme=light">
-    <img width="213" height="64" alt="Node.js, React, Next.js" title="Node.js, React, Next.js" src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,react,nextjs&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=nodejs&amp;theme=light">
+    <img width="64" height="64" alt="Node.js" title="Node.js" src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&amp;theme=dark">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=fastapi,tailwindcss,shadcn&amp;theme=light">
-    <img width="213" height="64" alt="FastAPI, Tailwind CSS, shadcn/ui" title="FastAPI, Tailwind CSS, shadcn/ui" src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,tailwindcss,shadcn&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=react&amp;theme=light">
+    <img width="64" height="64" alt="React" title="React" src="https://go-skill-icons.vercel.app/api/icons?i=react&amp;theme=dark">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vite,vitest&amp;theme=light">
-    <img width="139" height="64" alt="Vite, Vitest" title="Vite, Vitest" src="https://go-skill-icons.vercel.app/api/icons?i=vite,vitest&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=nextjs&amp;theme=light">
+    <img width="64" height="64" alt="Next.js" title="Next.js" src="https://go-skill-icons.vercel.app/api/icons?i=nextjs&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=fastapi&amp;theme=light">
+    <img width="64" height="64" alt="FastAPI" title="FastAPI" src="https://go-skill-icons.vercel.app/api/icons?i=fastapi&amp;theme=dark">
+  </picture>
+  <img width="64" height="64" alt="REST API" title="REST API" src="assets/tech-stack/rest-api.svg">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=json&amp;theme=light">
+    <img width="64" height="64" alt="JSON" title="JSON" src="https://go-skill-icons.vercel.app/api/icons?i=json&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=tailwindcss&amp;theme=light">
+    <img width="64" height="64" alt="Tailwind CSS" title="Tailwind CSS" src="https://go-skill-icons.vercel.app/api/icons?i=tailwindcss&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=shadcn&amp;theme=light">
+    <img width="64" height="64" alt="shadcn/ui" title="shadcn/ui" src="https://go-skill-icons.vercel.app/api/icons?i=shadcn&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vite&amp;theme=light">
+    <img width="64" height="64" alt="Vite" title="Vite" src="https://go-skill-icons.vercel.app/api/icons?i=vite&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vitest&amp;theme=light">
+    <img width="64" height="64" alt="Vitest" title="Vitest" src="https://go-skill-icons.vercel.app/api/icons?i=vitest&amp;theme=dark">
   </picture>
 </p>
 
@@ -61,12 +130,25 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
 <p>
   <img width="64" height="64" alt="Cohere" title="Cohere" src="assets/tech-stack/cohere.svg">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=n8n,postgresql&amp;theme=light">
-    <img width="139" height="64" alt="n8n, PostgreSQL and pgvector" title="n8n, PostgreSQL and pgvector" src="https://go-skill-icons.vercel.app/api/icons?i=n8n,postgresql&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=n8n&amp;theme=light">
+    <img width="64" height="64" alt="n8n" title="n8n" src="https://go-skill-icons.vercel.app/api/icons?i=n8n&amp;theme=dark">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=pandas,mlflow&amp;theme=light">
-    <img width="139" height="64" alt="pandas, MLflow" title="pandas, MLflow" src="https://go-skill-icons.vercel.app/api/icons?i=pandas,mlflow&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=postgresql&amp;theme=light">
+    <img width="64" height="64" alt="PostgreSQL" title="PostgreSQL" src="https://go-skill-icons.vercel.app/api/icons?i=postgresql&amp;theme=dark">
+  </picture>
+  <img width="64" height="64" alt="pgvector" title="pgvector" src="assets/tech-stack/pgvector.svg">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=pandas&amp;theme=light">
+    <img width="64" height="64" alt="pandas" title="pandas" src="https://go-skill-icons.vercel.app/api/icons?i=pandas&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=numpy&amp;theme=light">
+    <img width="64" height="64" alt="NumPy" title="NumPy" src="https://go-skill-icons.vercel.app/api/icons?i=numpy&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=mlflow&amp;theme=light">
+    <img width="64" height="64" alt="MLflow" title="MLflow" src="https://go-skill-icons.vercel.app/api/icons?i=mlflow&amp;theme=dark">
   </picture>
   <img width="64" height="64" alt="Jev" title="Jev" src="https://framerusercontent.com/images/kcuF2BEp5XaVfkmFB634IPRKQH0.png">
 </p>
