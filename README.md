@@ -54,6 +54,10 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
     <img width="64" height="64" alt="Git" title="Git" src="https://go-skill-icons.vercel.app/api/icons?i=git&amp;theme=dark">
   </picture>
   <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode&amp;theme=light">
+    <img width="64" height="64" alt="VS Code" title="VS Code" src="https://go-skill-icons.vercel.app/api/icons?i=vscode&amp;theme=dark">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=githubactions&amp;theme=light">
     <img width="64" height="64" alt="GitHub Actions" title="GitHub Actions" src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&amp;theme=dark">
   </picture>
@@ -139,6 +143,14 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
   </picture>
   <img width="64" height="64" alt="pgvector" title="pgvector" src="assets/tech-stack/pgvector.svg">
   <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=sqlserver&amp;theme=light">
+    <img width="64" height="64" alt="Microsoft SQL Server" title="Microsoft SQL Server" src="https://go-skill-icons.vercel.app/api/icons?i=sqlserver&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=mongodb&amp;theme=light">
+    <img width="64" height="64" alt="MongoDB" title="MongoDB" src="https://go-skill-icons.vercel.app/api/icons?i=mongodb&amp;theme=dark">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=pandas&amp;theme=light">
     <img width="64" height="64" alt="pandas" title="pandas" src="https://go-skill-icons.vercel.app/api/icons?i=pandas&amp;theme=dark">
   </picture>
@@ -149,6 +161,11 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=mlflow&amp;theme=light">
     <img width="64" height="64" alt="MLflow" title="MLflow" src="https://go-skill-icons.vercel.app/api/icons?i=mlflow&amp;theme=dark">
+  </picture>
+  <img width="64" height="64" alt="Power BI" title="Power BI" src="assets/tech-stack/power-bi.svg">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=tableau&amp;theme=light">
+    <img width="64" height="64" alt="Tableau" title="Tableau" src="https://go-skill-icons.vercel.app/api/icons?i=tableau&amp;theme=dark">
   </picture>
   <img width="64" height="64" alt="Jev" title="Jev" src="https://framerusercontent.com/images/kcuF2BEp5XaVfkmFB634IPRKQH0.png">
 </p>
