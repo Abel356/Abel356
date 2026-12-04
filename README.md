@@ -151,6 +151,14 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
     <img width="64" height="64" alt="MongoDB" title="MongoDB" src="https://go-skill-icons.vercel.app/api/icons?i=mongodb&amp;theme=dark">
   </picture>
   <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=snowflake&amp;theme=light">
+    <img width="64" height="64" alt="Snowflake" title="Snowflake" src="https://go-skill-icons.vercel.app/api/icons?i=snowflake&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=spark&amp;theme=light">
+    <img width="64" height="64" alt="Apache Spark" title="Apache Spark" src="https://go-skill-icons.vercel.app/api/icons?i=spark&amp;theme=dark">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=pandas&amp;theme=light">
     <img width="64" height="64" alt="pandas" title="pandas" src="https://go-skill-icons.vercel.app/api/icons?i=pandas&amp;theme=dark">
   </picture>
@@ -159,8 +167,16 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
     <img width="64" height="64" alt="NumPy" title="NumPy" src="https://go-skill-icons.vercel.app/api/icons?i=numpy&amp;theme=dark">
   </picture>
   <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=jupyter&amp;theme=light">
+    <img width="64" height="64" alt="Jupyter Notebook" title="Jupyter Notebook" src="https://go-skill-icons.vercel.app/api/icons?i=jupyter&amp;theme=dark">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=mlflow&amp;theme=light">
     <img width="64" height="64" alt="MLflow" title="MLflow" src="https://go-skill-icons.vercel.app/api/icons?i=mlflow&amp;theme=dark">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=excel&amp;theme=light">
+    <img width="64" height="64" alt="Excel" title="Excel" src="https://go-skill-icons.vercel.app/api/icons?i=excel&amp;theme=dark">
   </picture>
   <img width="64" height="64" alt="Power BI" title="Power BI" src="assets/tech-stack/power-bi.svg">
   <picture>
