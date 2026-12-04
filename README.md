@@ -174,10 +174,6 @@ I build backend systems, cloud automation, and AI tools. I study computer scienc
     <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=mlflow&amp;theme=light">
     <img width="64" height="64" alt="MLflow" title="MLflow" src="https://go-skill-icons.vercel.app/api/icons?i=mlflow&amp;theme=dark">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=excel&amp;theme=light">
-    <img width="64" height="64" alt="Excel" title="Excel" src="https://go-skill-icons.vercel.app/api/icons?i=excel&amp;theme=dark">
-  </picture>
   <img width="64" height="64" alt="Power BI" title="Power BI" src="assets/tech-stack/power-bi.svg">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=tableau&amp;theme=light">
